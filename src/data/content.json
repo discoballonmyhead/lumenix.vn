@@ -40,7 +40,7 @@
         "contact": "Liên Hệ"
       },
       "hero": {
-        "badge": "Chào mừng đến với Little Stars",
+        "badge": "Chào mừng đến với Luminex",
         "title": "Nơi Những Ngôi Sao Nhỏ",
         "titleHighlight": "Tỏa Sáng",
         "subtitle": "Chúng tôi tin rằng mỗi đứa trẻ đều là một ngôi sao độc đáo.",
@@ -62,7 +62,7 @@
       "about": {
         "badge": "Về Chúng Tôi",
         "title": "Xây Dựng Nền Tảng Vững Chắc",
-        "description": "Little Stars Academy được thành lập với sứ mệnh mang đến môi trường học tập an toàn, sáng tạo và đầy yêu thương cho trẻ em.",
+        "description": "Luminex Academy được thành lập với sứ mệnh mang đến môi trường học tập an toàn, sáng tạo và đầy yêu thương cho trẻ em.",
         "mission": {
           "title": "Sứ Mệnh",
           "text": "Nuôi dưỡng và phát triển toàn diện mỗi đứa trẻ."
@@ -286,7 +286,7 @@
             "initials": "VD",
             "name": "Anh Trần Văn Đức",
             "role": "Phụ huynh bé Gia Hân",
-            "text": "Little Stars thực sự là ngôi nhà thứ hai của con. Chương trình học cân bằng giữa học và chơi."
+            "text": "Luminex thực sự là ngôi nhà thứ hai của con. Chương trình học cân bằng giữa học và chơi."
           },
           {
             "initials": "TM",
@@ -314,7 +314,7 @@
         "button": "Đăng Ký Tư Vấn"
       },
       "footer": {
-        "description": "Little Stars Academy - Nơi những ngôi sao nhỏ tỏa sáng.",
+        "description": "Luminex Academy - Nơi những ngôi sao nhỏ tỏa sáng.",
         "quickLinks": "Liên Kết Nhanh",
         "contactTitle": "Liên Hệ",
         "newsletter": {
@@ -322,10 +322,10 @@
           "placeholder": "Email của bạn",
           "button": "Đăng Ký"
         },
-        "copyright": "© 2024 Little Stars Academy."
+        "copyright": "© 2024 Luminex Academy."
       },
       "aboutPage": {
-        "title": "Về Little Stars Academy",
+        "title": "Về Luminex Academy",
         "subtitle": "10 năm nuôi dưỡng những ngôi sao nhỏ"
       }
     },
@@ -339,8 +339,8 @@
         "contact": "Contact"
       },
       "hero": {
-        "badge": "Welcome to Little Stars",
-        "title": "Where Little Stars",
+        "badge": "Welcome to Luminex",
+        "title": "Where Luminex",
         "titleHighlight": "Shine Bright",
         "subtitle": "We believe every child is a unique star.",
         "cta": "View Programs",
@@ -361,7 +361,7 @@
       "about": {
         "badge": "About Us",
         "title": "Building Strong Foundations",
-        "description": "Little Stars Academy was founded to provide a safe, creative, and loving learning environment for children.",
+        "description": "Luminex Academy was founded to provide a safe, creative, and loving learning environment for children.",
         "mission": {
           "title": "Mission",
           "text": "Nurture and develop every child comprehensively."
@@ -585,7 +585,7 @@
             "initials": "VD",
             "name": "Mr. Tran Van Duc",
             "role": "Parent of Gia Han",
-            "text": "Little Stars is truly a second home. The curriculum balances learning and play."
+            "text": "Luminex is truly a second home. The curriculum balances learning and play."
           },
           {
             "initials": "TM",
@@ -613,7 +613,7 @@
         "button": "Book Consultation"
       },
       "footer": {
-        "description": "Little Stars Academy - Where little stars shine bright.",
+        "description": "Luminex Academy - Where Luminex shine bright.",
         "quickLinks": "Quick Links",
         "contactTitle": "Contact",
         "newsletter": {
@@ -621,11 +621,11 @@
           "placeholder": "Your email",
           "button": "Subscribe"
         },
-        "copyright": "© 2024 Little Stars Academy."
+        "copyright": "© 2024 Luminex Academy."
       },
       "aboutPage": {
-        "title": "About Little Stars Academy",
-        "subtitle": "10 years nurturing little stars"
+        "title": "About Luminex Academy",
+        "subtitle": "10 years nurturing Luminex"
       }
     }
   }

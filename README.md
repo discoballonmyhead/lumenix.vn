@@ -1,4 +1,4 @@
-# Little Stars Academy
+# Luminex Academy
 
 Vietnamese kindergarten website built with **Vite + React + React Router**.
 
