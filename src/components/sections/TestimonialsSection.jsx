@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { useLanguage } from '../context/LanguageContext';
+import { useLanguage } from '../../context/LanguageContext';
 
 export default function TestimonialsSection() {
   const { t } = useLanguage();
@@ -35,7 +35,14 @@ export default function TestimonialsSection() {
             <span className="testimonial-card__quote">"</span>
             <p className="testimonial-card__text">{current.text}</p>
             <div className="testimonial-card__author">
-              <div className="testimonial-card__avatar">👤</div>
+              <div className="testimonial-card__avatar" style={{
+                fontWeight: 700,
+                fontSize: '1rem',
+                color: 'var(--primary)',
+                fontFamily: 'var(--font-display)'
+              }}>
+                {current.initials || current.name?.split(' ').map(n => n[0]).join('').slice(0, 2)}
+              </div>
               <span className="testimonial-card__name">{current.name}</span>
               <span className="testimonial-card__role">{current.role}</span>
             </div>

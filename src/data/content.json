@@ -1,25 +1,33 @@
 {
   "site": {
-    "name": "Lumina Academy",
+    "name": "Luminex Academy",
     "tagline": {
-      "vi": "Trường Mầm Non",
-      "en": "Kindergarten & Preschool"
+      "vi": "Trung tâm Đào tạo Chất lượng cao",
+      "en": "Excellence Center"
     }
   },
   "contact": {
-    "address": "Hoang Mai, Ha Noi",
-    "phone": "+84 9999999999999",
-    "email": "info@lumina.edu.vn",
+    "address": "xyz, Hai ba Lake, Ha Noi",
+    "phone": "+84 12 1234 5678",
+    "email": "info@luminexacademy.edu.vn",
     "hours": {
       "vi": "Thứ 2 - Thứ 6: 7:00 - 17:30",
       "en": "Mon - Fri: 7:00 AM - 5:30 PM"
     }
   },
   "social": {
-    "facebook": "https://facebook.com/lumina",
-    "instagram": "https://instagram.com/lumina",
-    "youtube": "https://youtube.com/lumina",
-    "zalo": "https://zalo.me/lumina"
+    "facebook": "https://facebook.com/luminexacademy",
+    "instagram": "https://instagram.com/luminexacademy",
+    "youtube": "https://youtube.com/luminexacademy",
+    "zalo": "https://zalo.me/luminexacademy"
+  },
+  "stats": {
+    "students": 500,
+    "teachers": 25,
+    "years": 10,
+    "awards": 15,
+    "classrooms": 20,
+    "satisfaction": 98
   },
   "translations": {
     "vi": {
@@ -27,74 +35,87 @@
         "home": "Trang Chủ",
         "about": "Giới Thiệu",
         "programs": "Chương Trình",
-        "teachers": "Giáo Viên",
         "pricing": "Học Phí",
         "gallery": "Thư Viện",
         "contact": "Liên Hệ"
       },
       "hero": {
-        "badge": "Chào mừng đến với Lumina",
+        "badge": "Chào mừng đến với Little Stars",
         "title": "Nơi Những Ngôi Sao Nhỏ",
         "titleHighlight": "Tỏa Sáng",
-        "subtitle": "Chúng tôi tin rằng mỗi đứa trẻ đều là một ngôi sao độc đáo. Hãy để chúng tôi giúp con bạn tỏa sáng theo cách riêng của mình.",
-        "cta": "Đăng Ký Ngay",
+        "subtitle": "Chúng tôi tin rằng mỗi đứa trẻ đều là một ngôi sao độc đáo.",
+        "cta": "Xem Chương Trình",
         "ctaSecondary": "Tìm Hiểu Thêm",
-        "playGame": "Chơi Game"
+        "playGame": "Chơi Game",
+        "gameArea": "Trò Chơi Tương Tác",
+        "photos": "Hình Ảnh",
+        "video": "Video"
       },
       "stats": {
         "students": "Học Sinh",
         "teachers": "Giáo Viên",
         "years": "Năm Kinh Nghiệm",
-        "awards": "Giải Thưởng"
+        "awards": "Giải Thưởng",
+        "classrooms": "Phòng Học",
+        "satisfaction": "Hài Lòng"
       },
       "about": {
         "badge": "Về Chúng Tôi",
-        "title": "Xây Dựng Nền Tảng Vững Chắc Cho Tương Lai",
-        "description": "Lumina Academy được thành lập với sứ mệnh mang đến môi trường học tập an toàn, sáng tạo và đầy yêu thương cho trẻ em. Chúng tôi áp dụng phương pháp giáo dục tiên tiến, kết hợp học và chơi để phát triển toàn diện cho trẻ.",
+        "title": "Xây Dựng Nền Tảng Vững Chắc",
+        "description": "Little Stars Academy được thành lập với sứ mệnh mang đến môi trường học tập an toàn, sáng tạo và đầy yêu thương cho trẻ em.",
+        "mission": {
+          "title": "Sứ Mệnh",
+          "text": "Nuôi dưỡng và phát triển toàn diện mỗi đứa trẻ."
+        },
+        "vision": {
+          "title": "Tầm Nhìn",
+          "text": "Trở thành trường mầm non hàng đầu."
+        },
         "features": [
-          "Giáo viên giàu kinh nghiệm, yêu thương trẻ",
-          "Cơ sở vật chất hiện đại, an toàn",
-          "Chương trình học theo chuẩn quốc tế",
+          "Giáo viên giàu kinh nghiệm",
+          "Cơ sở vật chất hiện đại",
+          "Chương trình quốc tế",
           "Hoạt động ngoại khóa phong phú"
-        ]
+        ],
+        "learnMore": "Tìm Hiểu Thêm"
       },
       "programs": {
-        "badge": "Chương Trình Học",
+        "badge": "Chương Trình",
         "title": "Các Chương Trình Đào Tạo",
-        "subtitle": "Được thiết kế phù hợp với từng độ tuổi, giúp trẻ phát triển toàn diện",
+        "subtitle": "Thiết kế phù hợp với từng độ tuổi",
         "items": [
           {
-            "icon": "🎨",
+            "code": "ST",
             "title": "Lớp Sáng Tạo",
             "age": "2-3 tuổi",
-            "description": "Phát triển khả năng sáng tạo thông qua nghệ thuật và âm nhạc"
+            "description": "Phát triển sáng tạo qua nghệ thuật và âm nhạc"
           },
           {
-            "icon": "🧩",
+            "code": "GD",
             "title": "Trò Chơi Giáo Dục",
             "age": "3-4 tuổi",
-            "description": "Học thông qua các trò chơi phát triển tư duy logic"
+            "description": "Học qua trò chơi phát triển tư duy"
           },
           {
-            "icon": "🌳",
+            "code": "TN",
             "title": "Khám Phá Thiên Nhiên",
             "age": "4-5 tuổi",
-            "description": "Tìm hiểu về thế giới xung quanh qua hoạt động ngoài trời"
+            "description": "Tìm hiểu thế giới qua hoạt động ngoài trời"
           },
           {
-            "icon": "📚",
+            "code": "TH",
             "title": "Chuẩn Bị Tiểu Học",
             "age": "5-6 tuổi",
-            "description": "Trang bị kỹ năng cần thiết cho bậc tiểu học"
+            "description": "Trang bị kỹ năng cho tiểu học"
           },
           {
-            "icon": "🌍",
+            "code": "EN",
             "title": "Tiếng Anh Vui Vẻ",
             "age": "3-6 tuổi",
-            "description": "Làm quen với tiếng Anh qua các hoạt động tương tác"
+            "description": "Làm quen tiếng Anh qua hoạt động tương tác"
           },
           {
-            "icon": "🎵",
+            "code": "AN",
             "title": "Âm Nhạc & Vận Động",
             "age": "2-6 tuổi",
             "description": "Phát triển năng khiếu âm nhạc và thể chất"
@@ -102,92 +123,176 @@
         ]
       },
       "teachers": {
-        "badge": "Đội Ngũ Giáo Viên",
+        "badge": "Đội Ngũ",
         "title": "Gặp Gỡ Các Thầy Cô",
-        "subtitle": "Đội ngũ giáo viên giàu kinh nghiệm và tận tâm",
+        "subtitle": "Đội ngũ giàu kinh nghiệm và tận tâm",
         "items": [
           {
+            "initials": "NL",
             "name": "Cô Nguyễn Thị Lan",
             "role": "Hiệu Trưởng",
-            "experience": "15 năm kinh nghiệm",
-            "description": "Thạc sĩ Giáo dục Mầm non, chuyên gia phát triển trẻ em"
+            "experience": "15 năm",
+            "description": "Thạc sĩ Giáo dục Mầm non"
           },
           {
+            "initials": "TH",
             "name": "Cô Trần Minh Hà",
             "role": "Giáo Viên Chủ Nhiệm",
-            "experience": "10 năm kinh nghiệm",
-            "description": "Chứng chỉ Montessori quốc tế, đam mê giáo dục sớm"
+            "experience": "10 năm",
+            "description": "Chứng chỉ Montessori quốc tế"
           },
           {
+            "initials": "DW",
             "name": "Thầy David Wilson",
             "role": "Giáo Viên Tiếng Anh",
-            "experience": "8 năm kinh nghiệm",
-            "description": "Giáo viên bản ngữ, chứng chỉ TESOL, yêu thích văn hóa Việt Nam"
+            "experience": "8 năm",
+            "description": "Giáo viên bản ngữ, chứng chỉ TESOL"
           }
         ]
       },
       "pricing": {
         "badge": "Học Phí",
-        "title": "Các Gói Học Phí",
-        "subtitle": "Linh hoạt, phù hợp với nhu cầu của mỗi gia đình",
+        "title": "Chi Phí & Học Phí",
+        "subtitle": "Đa dạng lựa chọn phù hợp với mỗi gia đình",
         "currency": "VNĐ",
-        "period": "/tháng",
-        "cta": "Đăng Ký",
-        "popular": "Phổ Biến",
-        "items": [
-          {
-            "name": "Cơ Bản",
-            "price": "3.500.000",
-            "features": [
-              "Chương trình học chuẩn",
-              "Bữa ăn dinh dưỡng",
-              "Hoạt động ngoại khóa cơ bản",
-              "Báo cáo hàng tháng"
-            ]
-          },
-          {
-            "name": "Tiêu Chuẩn",
-            "price": "5.500.000",
-            "popular": true,
-            "features": [
-              "Tất cả quyền lợi Cơ Bản",
-              "Lớp tiếng Anh với giáo viên bản ngữ",
-              "Lớp năng khiếu (nhạc/họa)",
-              "Xe đưa đón",
-              "Báo cáo hàng tuần"
-            ]
-          },
-          {
-            "name": "Cao Cấp",
-            "price": "8.000.000",
-            "features": [
-              "Tất cả quyền lợi Tiêu Chuẩn",
-              "Lớp học 1:1 với chuyên gia",
-              "Chương trình quốc tế",
-              "Hoạt động dã ngoại hàng tháng",
-              "Tư vấn phụ huynh riêng"
-            ]
-          }
-        ]
+        "enrollment": {
+          "title": "Phí Ghi Danh (Một Lần)",
+          "items": [
+            {
+              "name": "Phí Hồ Sơ",
+              "price": "500.000",
+              "note": "Không hoàn lại"
+            },
+            {
+              "name": "Phí Nhập Học",
+              "price": "2.000.000",
+              "note": "Bao gồm đồng phục, sách vở"
+            },
+            {
+              "name": "Phí Cơ Sở Vật Chất",
+              "price": "1.500.000",
+              "note": "Một lần/năm học"
+            }
+          ]
+        },
+        "tuition": {
+          "title": "Học Phí Theo Độ Tuổi (Học Kỳ 5 Tháng)",
+          "items": [
+            {
+              "name": "Nhóm Mầm",
+              "age": "2-3 tuổi",
+              "price": "15.000.000",
+              "monthly": "3.000.000/tháng",
+              "includes": [
+                "Chương trình cơ bản",
+                "Bữa ăn chính + phụ",
+                "Hoạt động vui chơi"
+              ]
+            },
+            {
+              "name": "Nhóm Chồi",
+              "age": "3-4 tuổi",
+              "price": "17.500.000",
+              "monthly": "3.500.000/tháng",
+              "includes": [
+                "Chương trình nâng cao",
+                "Bữa ăn dinh dưỡng",
+                "Tiếng Anh cơ bản"
+              ]
+            },
+            {
+              "name": "Nhóm Lá",
+              "age": "4-5 tuổi",
+              "price": "20.000.000",
+              "monthly": "4.000.000/tháng",
+              "includes": [
+                "Chuẩn bị tiền tiểu học",
+                "Tiếng Anh bản ngữ",
+                "Lớp năng khiếu"
+              ]
+            },
+            {
+              "name": "Lớp Lớn",
+              "age": "5-6 tuổi",
+              "price": "22.500.000",
+              "monthly": "4.500.000/tháng",
+              "includes": [
+                "Chương trình tiểu học",
+                "Tiếng Anh chuyên sâu",
+                "Kỹ năng sống"
+              ]
+            }
+          ]
+        },
+        "addons": {
+          "title": "Dịch Vụ Thêm (Tùy Chọn)",
+          "items": [
+            {
+              "name": "Xe Đưa Đón",
+              "price": "800.000/tháng",
+              "note": "Trong bán kính 5km"
+            },
+            {
+              "name": "Tiếng Anh Nâng Cao",
+              "price": "1.200.000/tháng",
+              "note": "4 buổi/tuần với giáo viên bản ngữ"
+            },
+            {
+              "name": "Lớp Năng Khiếu",
+              "price": "600.000/tháng/môn",
+              "note": "Piano, Vẽ, Múa, Võ thuật"
+            },
+            {
+              "name": "Trông Trẻ Ngoài Giờ",
+              "price": "50.000/giờ",
+              "note": "Sau 17:30"
+            }
+          ]
+        },
+        "discounts": {
+          "title": "Ưu Đãi",
+          "items": [
+            {
+              "name": "Anh/chị em ruột",
+              "value": "Giảm 10%",
+              "note": "Cho con thứ 2 trở đi"
+            },
+            {
+              "name": "Đóng cả năm",
+              "value": "Giảm 5%",
+              "note": "Đóng trước 10 tháng"
+            },
+            {
+              "name": "Giới thiệu bạn",
+              "value": "500.000 VNĐ",
+              "note": "Khi bạn nhập học thành công"
+            }
+          ]
+        },
+        "cta": "Đăng Ký Tư Vấn",
+        "note": "Học phí có thể thay đổi theo năm học. Vui lòng liên hệ để biết thông tin mới nhất."
       },
       "testimonials": {
         "badge": "Phụ Huynh Nói Gì",
         "title": "Đánh Giá Từ Phụ Huynh",
         "items": [
           {
+            "initials": "TL",
             "name": "Chị Nguyễn Thùy Linh",
             "role": "Phụ huynh bé Minh Anh",
-            "text": "Con tôi rất thích đến trường mỗi ngày. Các cô giáo tận tâm và môi trường học tập rất tuyệt vời. Tôi thấy con tiến bộ rõ rệt sau mỗi tháng."
+            "text": "Con tôi rất thích đến trường mỗi ngày. Các cô giáo tận tâm và môi trường học tập rất tuyệt vời."
           },
           {
+            "initials": "VD",
             "name": "Anh Trần Văn Đức",
             "role": "Phụ huynh bé Gia Hân",
-            "text": "Lumina thực sự là ngôi nhà thứ hai của con. Chương trình học cân bằng giữa học và chơi, giúp con phát triển toàn diện cả về thể chất lẫn tinh thần."
+            "text": "Little Stars thực sự là ngôi nhà thứ hai của con. Chương trình học cân bằng giữa học và chơi."
           },
           {
+            "initials": "TM",
             "name": "Chị Lê Thị Mai",
             "role": "Phụ huynh bé Bảo Nam",
-            "text": "Tôi rất ấn tượng với phương pháp giáo dục ở đây. Con tôi từ một bé nhút nhát đã trở nên tự tin và năng động hơn rất nhiều."
+            "text": "Tôi rất ấn tượng với phương pháp giáo dục ở đây. Con tôi đã trở nên tự tin hơn rất nhiều."
           }
         ]
       },
@@ -205,19 +310,23 @@
       },
       "cta": {
         "title": "Sẵn Sàng Cho Con Bạn Một Khởi Đầu Tuyệt Vời?",
-        "subtitle": "Đăng ký ngay hôm nay để nhận tư vấn miễn phí và tham quan trường",
+        "subtitle": "Đăng ký ngay để nhận tư vấn miễn phí và tham quan trường",
         "button": "Đăng Ký Tư Vấn"
       },
       "footer": {
-        "description": "Lumina Academy - Nơi những ngôi sao nhỏ tỏa sáng. Chúng tôi cam kết mang đến môi trường giáo dục tốt nhất cho con bạn.",
+        "description": "Little Stars Academy - Nơi những ngôi sao nhỏ tỏa sáng.",
         "quickLinks": "Liên Kết Nhanh",
-        "contactTitle": "Thông Tin Liên Hệ",
+        "contactTitle": "Liên Hệ",
         "newsletter": {
           "title": "Đăng Ký Nhận Tin",
           "placeholder": "Email của bạn",
           "button": "Đăng Ký"
         },
-        "copyright": "© 2024 Lumina Academy. Bảo lưu mọi quyền."
+        "copyright": "© 2024 Little Stars Academy."
+      },
+      "aboutPage": {
+        "title": "Về Little Stars Academy",
+        "subtitle": "10 năm nuôi dưỡng những ngôi sao nhỏ"
       }
     },
     "en": {
@@ -225,172 +334,269 @@
         "home": "Home",
         "about": "About",
         "programs": "Programs",
-        "teachers": "Teachers",
         "pricing": "Pricing",
         "gallery": "Gallery",
         "contact": "Contact"
       },
       "hero": {
-        "badge": "Welcome to Lumina",
-        "title": "Where Lumina",
+        "badge": "Welcome to Little Stars",
+        "title": "Where Little Stars",
         "titleHighlight": "Shine Bright",
-        "subtitle": "We believe every child is a unique star. Let us help your child shine in their own special way.",
-        "cta": "Enroll Now",
+        "subtitle": "We believe every child is a unique star.",
+        "cta": "View Programs",
         "ctaSecondary": "Learn More",
-        "playGame": "Play Game"
+        "playGame": "Play Game",
+        "gameArea": "Interactive Game",
+        "photos": "Photos",
+        "video": "Video"
       },
       "stats": {
         "students": "Students",
         "teachers": "Teachers",
-        "years": "Years Experience",
-        "awards": "Awards"
+        "years": "Years",
+        "awards": "Awards",
+        "classrooms": "Classrooms",
+        "satisfaction": "Satisfaction"
       },
       "about": {
         "badge": "About Us",
-        "title": "Building Strong Foundations For The Future",
-        "description": "Lumina Academy was founded with the mission to provide a safe, creative, and loving learning environment for children. We apply advanced educational methods, combining learning and play for comprehensive child development.",
+        "title": "Building Strong Foundations",
+        "description": "Little Stars Academy was founded to provide a safe, creative, and loving learning environment for children.",
+        "mission": {
+          "title": "Mission",
+          "text": "Nurture and develop every child comprehensively."
+        },
+        "vision": {
+          "title": "Vision",
+          "text": "Become a leading kindergarten."
+        },
         "features": [
-          "Experienced, caring teachers",
-          "Modern, safe facilities",
-          "International standard curriculum",
-          "Rich extracurricular activities"
-        ]
+          "Experienced teachers",
+          "Modern facilities",
+          "International curriculum",
+          "Rich activities"
+        ],
+        "learnMore": "Learn More"
       },
       "programs": {
-        "badge": "Our Programs",
+        "badge": "Programs",
         "title": "Educational Programs",
-        "subtitle": "Designed for each age group, helping children develop comprehensively",
+        "subtitle": "Designed for each age group",
         "items": [
           {
-            "icon": "🎨",
+            "code": "CR",
             "title": "Creative Class",
             "age": "2-3 years",
             "description": "Develop creativity through art and music"
           },
           {
-            "icon": "🧩",
+            "code": "EG",
             "title": "Educational Games",
             "age": "3-4 years",
-            "description": "Learn through games that develop logical thinking"
+            "description": "Learn through games that develop thinking"
           },
           {
-            "icon": "🌳",
+            "code": "ND",
             "title": "Nature Discovery",
             "age": "4-5 years",
             "description": "Explore the world through outdoor activities"
           },
           {
-            "icon": "📚",
+            "code": "PP",
             "title": "Primary Prep",
             "age": "5-6 years",
-            "description": "Equip essential skills for primary school"
+            "description": "Equip skills for primary school"
           },
           {
-            "icon": "🌍",
+            "code": "FE",
             "title": "Fun English",
             "age": "3-6 years",
             "description": "Learn English through interactive activities"
           },
           {
-            "icon": "🎵",
+            "code": "MM",
             "title": "Music & Movement",
             "age": "2-6 years",
-            "description": "Develop musical talent and physical skills"
+            "description": "Develop musical and physical skills"
           }
         ]
       },
       "teachers": {
-        "badge": "Our Teachers",
-        "title": "Meet Our Team",
-        "subtitle": "Experienced and dedicated teaching staff",
+        "badge": "Team",
+        "title": "Meet Our Teachers",
+        "subtitle": "Experienced and dedicated staff",
         "items": [
           {
+            "initials": "NL",
             "name": "Ms. Nguyen Thi Lan",
             "role": "Principal",
-            "experience": "15 years experience",
-            "description": "Master's in Early Childhood Education, child development specialist"
+            "experience": "15 years",
+            "description": "Master's in Early Education"
           },
           {
+            "initials": "TH",
             "name": "Ms. Tran Minh Ha",
             "role": "Head Teacher",
-            "experience": "10 years experience",
-            "description": "International Montessori certified, passionate about early education"
+            "experience": "10 years",
+            "description": "International Montessori certified"
           },
           {
+            "initials": "DW",
             "name": "Mr. David Wilson",
             "role": "English Teacher",
-            "experience": "8 years experience",
-            "description": "Native speaker, TESOL certified, loves Vietnamese culture"
+            "experience": "8 years",
+            "description": "Native speaker, TESOL certified"
           }
         ]
       },
       "pricing": {
         "badge": "Tuition",
-        "title": "Pricing Plans",
-        "subtitle": "Flexible options to suit every family's needs",
-        "currency": "USD",
-        "period": "/month",
-        "cta": "Enroll",
-        "popular": "Popular",
-        "items": [
-          {
-            "name": "Basic",
-            "price": "150",
-            "features": [
-              "Standard curriculum",
-              "Nutritious meals",
-              "Basic extracurricular activities",
-              "Monthly reports"
-            ]
-          },
-          {
-            "name": "Standard",
-            "price": "240",
-            "popular": true,
-            "features": [
-              "All Basic benefits",
-              "English with native teachers",
-              "Talent classes (music/art)",
-              "School bus service",
-              "Weekly reports"
-            ]
-          },
-          {
-            "name": "Premium",
-            "price": "350",
-            "features": [
-              "All Standard benefits",
-              "1:1 classes with specialists",
-              "International curriculum",
-              "Monthly field trips",
-              "Personal parent consultation"
-            ]
-          }
-        ]
+        "title": "Fees & Tuition",
+        "subtitle": "Flexible options for every family",
+        "currency": "VND",
+        "enrollment": {
+          "title": "Enrollment Fees (One-Time)",
+          "items": [
+            {
+              "name": "Application Fee",
+              "price": "500,000",
+              "note": "Non-refundable"
+            },
+            {
+              "name": "Registration Fee",
+              "price": "2,000,000",
+              "note": "Includes uniform, books"
+            },
+            {
+              "name": "Facility Fee",
+              "price": "1,500,000",
+              "note": "Once per school year"
+            }
+          ]
+        },
+        "tuition": {
+          "title": "Tuition by Age (Per Semester - 5 Months)",
+          "items": [
+            {
+              "name": "Toddler",
+              "age": "2-3 years",
+              "price": "15,000,000",
+              "monthly": "3,000,000/month",
+              "includes": [
+                "Basic curriculum",
+                "Meals + snacks",
+                "Play activities"
+              ]
+            },
+            {
+              "name": "Pre-K",
+              "age": "3-4 years",
+              "price": "17,500,000",
+              "monthly": "3,500,000/month",
+              "includes": [
+                "Advanced curriculum",
+                "Nutritious meals",
+                "Basic English"
+              ]
+            },
+            {
+              "name": "Kindergarten",
+              "age": "4-5 years",
+              "price": "20,000,000",
+              "monthly": "4,000,000/month",
+              "includes": [
+                "Pre-primary prep",
+                "Native English",
+                "Talent classes"
+              ]
+            },
+            {
+              "name": "Senior K",
+              "age": "5-6 years",
+              "price": "22,500,000",
+              "monthly": "4,500,000/month",
+              "includes": [
+                "Primary curriculum",
+                "Intensive English",
+                "Life skills"
+              ]
+            }
+          ]
+        },
+        "addons": {
+          "title": "Add-on Services (Optional)",
+          "items": [
+            {
+              "name": "School Bus",
+              "price": "800,000/month",
+              "note": "Within 5km"
+            },
+            {
+              "name": "Advanced English",
+              "price": "1,200,000/month",
+              "note": "4 sessions/week with native teacher"
+            },
+            {
+              "name": "Talent Classes",
+              "price": "600,000/month/class",
+              "note": "Piano, Art, Dance, Martial Arts"
+            },
+            {
+              "name": "Extended Care",
+              "price": "50,000/hour",
+              "note": "After 5:30 PM"
+            }
+          ]
+        },
+        "discounts": {
+          "title": "Discounts",
+          "items": [
+            {
+              "name": "Siblings",
+              "value": "10% off",
+              "note": "For 2nd child onwards"
+            },
+            {
+              "name": "Annual Payment",
+              "value": "5% off",
+              "note": "Pay 10 months upfront"
+            },
+            {
+              "name": "Referral Bonus",
+              "value": "500,000 VND",
+              "note": "When referral enrolls"
+            }
+          ]
+        },
+        "cta": "Book Consultation",
+        "note": "Tuition may change by school year. Please contact us for latest info."
       },
       "testimonials": {
         "badge": "Testimonials",
         "title": "What Parents Say",
         "items": [
           {
+            "initials": "TL",
             "name": "Mrs. Nguyen Thuy Linh",
             "role": "Parent of Minh Anh",
-            "text": "My child loves going to school every day. The teachers are dedicated and the learning environment is wonderful. I see clear progress every month."
+            "text": "My child loves going to school every day. The teachers are dedicated and wonderful."
           },
           {
+            "initials": "VD",
             "name": "Mr. Tran Van Duc",
             "role": "Parent of Gia Han",
-            "text": "Lumina is truly a second home for my child. The curriculum balances learning and play, helping develop both physical and mental well-being."
+            "text": "Little Stars is truly a second home. The curriculum balances learning and play."
           },
           {
+            "initials": "TM",
             "name": "Mrs. Le Thi Mai",
             "role": "Parent of Bao Nam",
-            "text": "I'm very impressed with the teaching methods here. My shy child has become much more confident and active."
+            "text": "Very impressed with the teaching methods. My shy child has become confident."
           }
         ]
       },
       "gallery": {
-        "badge": "Photo Gallery",
+        "badge": "Gallery",
         "title": "Memorable Moments",
         "categories": [
           "Learning",
@@ -403,26 +609,24 @@
       },
       "cta": {
         "title": "Ready to Give Your Child a Great Start?",
-        "subtitle": "Register today for free consultation and school tour",
+        "subtitle": "Register for free consultation and school tour",
         "button": "Book Consultation"
       },
       "footer": {
-        "description": "Lumina Academy - Where Lumina shine bright. We are committed to providing the best educational environment for your child.",
+        "description": "Little Stars Academy - Where little stars shine bright.",
         "quickLinks": "Quick Links",
-        "contactTitle": "Contact Info",
+        "contactTitle": "Contact",
         "newsletter": {
           "title": "Subscribe",
           "placeholder": "Your email",
           "button": "Subscribe"
         },
-        "copyright": "© 2024 Lumina Academy. All rights reserved."
+        "copyright": "© 2024 Little Stars Academy."
+      },
+      "aboutPage": {
+        "title": "About Little Stars Academy",
+        "subtitle": "10 years nurturing little stars"
       }
     }
-  },
-  "stats": {
-    "students": 500,
-    "teachers": 25,
-    "years": 10,
-    "awards": 15
   }
 }

@@ -4,7 +4,7 @@ import content from '../data/content.json';
 const LanguageContext = createContext();
 
 export function LanguageProvider({ children }) {
-  const [language, setLanguage] = useState('vi'); // Default to Vietnamese
+  const [language, setLanguage] = useState('vi');
 
   const t = (key) => {
     const keys = key.split('.');

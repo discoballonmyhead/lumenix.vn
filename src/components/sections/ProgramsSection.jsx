@@ -1,4 +1,4 @@
-import { useLanguage } from '../context/LanguageContext';
+import { useLanguage } from '../../context/LanguageContext';
 
 export default function ProgramsSection() {
   const { t } = useLanguage();
@@ -16,7 +16,7 @@ export default function ProgramsSection() {
         <div className="programs__grid">
           {Array.isArray(programs) && programs.map((program, index) => (
             <div key={index} className="program-card">
-              <div className="program-card__icon">{program.icon}</div>
+              <div className="program-card__icon">{program.code || (index + 1)}</div>
               <h3 className="program-card__title">{program.title}</h3>
               <span className="program-card__age">{program.age}</span>
               <p className="program-card__description">{program.description}</p>

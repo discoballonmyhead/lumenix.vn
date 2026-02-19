@@ -1,64 +1,77 @@
-# Lumina Academy
+# Little Stars Academy
 
-A beautiful, responsive Vietnamese kindergarten website built with **Vite + React** featuring:
-- 🎨 Animated nova background (orange, lavender, turquoise, Vietnam red)
-- 🌐 Bilingual support (Vietnamese/English)
-- 🎮 Phaser game container ready for integration
-- 📱 Fully responsive design
-- 📄 JSON-based content management
+Vietnamese kindergarten website built with **Vite + React + React Router**.
 
-## 🚀 Quick Start
+## Features
+
+- **Two Hero Variants:**
+  - `HeroWithGame` - Interactive Phaser game with image fallback
+  - `HeroWithCarousel` - Auto-sliding images or video background
+- **Separate About Page** - Stats, teachers, facilities, testimonials
+- **Diverse Pricing** - Enrollment fees, tuition by age, add-ons, discounts (not subscriptions)
+- **Bilingual** - Vietnamese (default) / English
+- **Fully Responsive** - Mobile, tablet, desktop
+
+## Quick Start
 
 ```bash
-# Install dependencies
 npm install
-
-# Start development server
 npm run dev
-
-# Build for production
-npm run build
 ```
 
-The site will be available at `http://localhost:5173`
+Site runs at `http://localhost:5173`
 
-## 📁 Project Structure
+## Switching Hero Type
+
+In `src/App.jsx`, change the `heroType` prop:
+
+```jsx
+// Carousel with slideshow/video (default)
+<Route path="/" element={<HomePage heroType="carousel" />} />
+
+// Game with fallback image
+<Route path="/" element={<HomePage heroType="game" />} />
+```
+
+## Project Structure
 
 ```
 src/
-├── components/          # React components
-│   ├── NovaBackground   # Animated gradient background
-│   ├── Navigation       # Sticky nav with language toggle
-│   ├── HeroSection      # Hero with GAME CONTAINER
-│   └── ...              # Other sections
-├── context/             # Language context (VI/EN)
-├── data/content.json    # All text content
-├── game/                # Phaser game integration
-│   ├── README.md        # 📖 PHASER DOCUMENTATION
-│   ├── usePhaser.js     # React hook
-│   └── scenes/          # Game scenes
-└── styles/main.css      # All styles
+├── pages/
+│   ├── HomePage.jsx      # Main landing page
+│   └── AboutPage.jsx     # Separate about page
+├── components/
+│   ├── hero/
+│   │   ├── HeroWithGame.jsx
+│   │   └── HeroWithCarousel.jsx
+│   ├── sections/         # Modular sections
+│   └── common/           # Nav, Footer
+├── game/                 # Phaser integration
+├── data/content.json     # All text content
+└── styles/main.css
 ```
 
-## 🎮 Game Container
+## Adding Images
 
-The hero section includes a ready-to-use game container:
+Replace `<ImagePlaceholder />` components with actual images:
+- Hero slides in `HeroWithCarousel.jsx`
+- About images in `AboutPage.jsx`
+- Teacher photos in `TeachersSection.jsx`
+- Gallery images in `GallerySection.jsx`
 
-```jsx
-<div id="game-container" data-game-ready="true">
-  {/* Phaser game renders here */}
-</div>
-```
+## Pricing Structure
 
-**See `src/game/README.md` for complete Phaser integration guide!**
+The pricing is organized into:
+1. **Enrollment Fees** - One-time fees (application, registration, facility)
+2. **Tuition by Age** - Semester-based fees per age group
+3. **Add-on Services** - Optional extras (bus, English, talent classes)
+4. **Discounts** - Sibling, annual payment, referral bonuses
 
-## 🌐 Changing Content
+Edit in `src/data/content.json` under `pricing`.
 
-Edit `src/data/content.json` to update all text in both languages.
-
-## 📦 Deployment
+## Build
 
 ```bash
 npm run build
-# Deploy the 'dist' folder to any static host
+# Deploy the 'dist' folder
 ```
